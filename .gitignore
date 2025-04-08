@@ -6,4 +6,5 @@
 /public/emojis
 *~
 /composer.phar
-.env
+config.bat
+node_modules
